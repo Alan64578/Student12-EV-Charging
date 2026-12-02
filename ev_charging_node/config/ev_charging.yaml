@@ -1,0 +1,24 @@
+# Parameters for ev_charging when run on its own (launch/ev_charging.launch.py).
+# The group and master launch files use smart_city_bringup/config/ev_charging.yaml,
+# so keep the two the same.
+/**:
+  ros__parameters:
+    student_id: 12
+    publish_rate_hz: 1.0
+
+    # 10x7 + 4x50 + 2x150 = 570 kW max
+    num_slow_chargers: 10
+    num_fast_chargers: 4
+    num_ultra_fast_chargers: 2
+
+    # Strategies
+    balanced_cap_kw: 250.0     # Balanced keeps the total under this
+    load_shedding_pct: 40.0    # LoadShedding charges at this rate
+    relax_delay_s: 5.0         # how long the grid has to be calm before easing off
+
+    # Used when there's no parking data
+    default_occupancy_pct: 30.0
+
+    # Charging sessions
+    battery_kwh: 60.0          # every car has the same size battery
+    sim_speed: 60.0            # 60 = one second here is one minute of charging
