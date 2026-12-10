@@ -15,9 +15,9 @@
 
 ## UML Class Diagram
 
-![UML class diagram](uml/ev_charging_uml.png)
+![UML class diagram](uml/ev_charging_uml.drawio.png)
 
-Source file: [`uml/ev_charging_uml.drawio`](uml/ev_charging_uml.drawio)
+Source file: [`uml/ev_charging_uml.drawio`](uml/ev_charging_uml.drawio.png)
 
 ## Pattern justification
 
