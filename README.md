@@ -13,6 +13,12 @@
 - `EvChargingNode` inherits from `rclcpp::Node`, `SmartCityComponent` and `SystemNode`. It owns the network and the active strategy and does all the ROS 2 work.
 - The domain classes have no ROS 2 code, so they are built as a separate library and unit tested with GoogleTest.
 
+## UML Class Diagram
+
+![UML class diagram](uml/ev_charging_uml.png)
+
+Source file: [`uml/ev_charging_uml.drawio`](uml/ev_charging_uml.drawio)
+
 ## Pattern justification
 
 - **Observer:** the node subscribes to `/energy/grid_status`, `/energy/demand` and `/parking/status`. Each callback only stores the latest message. The timer then combines them once a second, so a callback never blocks.
