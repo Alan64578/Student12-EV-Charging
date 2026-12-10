@@ -1,7 +1,5 @@
 # EV Charging Network (Student 12)
 
-ROS 2 node `ev_charging_node` for the ELX4 Object Programming Smart City assignment. C++17, ROS 2 Lyrical.
-
 ## Contents
 
 - `ev_charging_node/` - the package (headers, source, unit tests, config, launch file)
