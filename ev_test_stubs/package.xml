@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypenamespace="http://www.w3.org/2001/XMLSchema"?>
+<!-- AI-assisted (Claude, Opus 5.5) - see AI Usage section 'Test stand-ins for Students 8, 9 and 10' in the report. Whole file. Test tool only, not part of the submitted node. -->
+<package format="3">
+  <name>ev_test_stubs</name>
+  <version>0.1.0</version>
+  <description>Test-only stand-ins for Students 8 (parking), 9 (energy demand) and 10 (power grid), used to test ev_charging_node on its own. Not part of the ev_charging_node package.</description>
+  <maintainer email="student12@example.com">Student 12</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>smart_city_interfaces</depend>
+  <depend>smart_city_common</depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ev_charging_node</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
