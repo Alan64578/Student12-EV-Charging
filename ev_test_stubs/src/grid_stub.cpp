@@ -1,5 +1,4 @@
 // AI-assisted (Claude, Opus 5.5) - see AI Usage section 'Test stand-ins for Students 8, 9 and 10' in the report
-// Whole file. Test tool only, not part of the submitted node.
 // grid_stub.cpp
 // Test stand-in for Student 10 (power grid). Publishes /energy/grid_status every second.
 // Mode works the same as ScenarioPublisher::publishGrid() in the scenario_publishers package.
