@@ -1,5 +1,4 @@
 // AI-assisted (Claude, Opus 5.5) - see AI Usage section 'Test stand-ins for Students 8, 9 and 10' in the report
-// Whole file. Test tool only, not part of the submitted node.
 // demand_stub.cpp
 // Test stand-in for Student 9 (energy demand). Publishes /energy/demand every second.
 // e.g. ros2 param set /demand_stub trend PEAK
